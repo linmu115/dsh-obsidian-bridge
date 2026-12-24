@@ -46,3 +46,8 @@ dsh plugin --profile web add ./dsh-obsidian-bridge-0.4.1-rc2.11.tgz
 本版开放 `.obsidian` 等隐藏文件读写、插件安装/卸载/启停和任意 JavaScript `eval`。无需 Core、Maintenance、Sticker 或 Codex Runtime；Obsidian 侧桥沿用现有绑定接口，不需配套升级。`eval` 具有 Obsidian 进程权限，不是 Vault 文件系统沙箱。
 
 源码开发：[独立克隆、锁定依赖与打包](docs/BUILD.md)。
+
+
+## 许可协议
+
+本项目的原创内容采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。第三方代码、数据及其他素材沿用各自的许可条款。
